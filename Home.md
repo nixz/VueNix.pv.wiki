@@ -11,7 +11,7 @@
 
 ## Compilation
 
-Open Git-Bash application and create/change directory to the required folder
+Open git-bash application and create/change directory to the required folder
 
     # mkdir VueNix.pv
     # cd Vuenix.pv
@@ -24,7 +24,7 @@ Make a build directory
 
     # mkdir build
 
-Run CMake-gui set the source and build directories to the corresponding source directory (/path/to/VueNix.pv/VueNix.pv) and build directory (/path/to/VueNix.pv/build)
+Run cmake-gui set the source and build directories to the corresponding source directory (/path/to/VueNix.pv/VueNix.pv) and build directory (/path/to/VueNix.pv/build)
 
 Add path to QT and OpenVR 
 
