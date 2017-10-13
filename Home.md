@@ -11,17 +11,22 @@
 
 ## Compilation
 
-Clone VueNix.pv
+* Open Git-Bash application and create/change directory to the required folder
+
+    # mkdir VueNix.pv
+    # cd Vuenix.pv
+
+* Clone VueNix.pv source into VueNix.pv source directory
 
     # git clone git@github.com:nixz/VueNix.pv.git
 
-Make a build directory
+* Make a build directory
 
-Run CMake-gui
+    # mkdir build
 
-Set the source and build directories
+* Run CMake-gui set the source and build directories to the corresponding source and build directory
 
-Add path to QT and OpenVR
+* Add path to QT and OpenVR 
 
 Configure and Make
 
