@@ -12,6 +12,7 @@
 ## Compilation
 
 Clone VueNix.pv
+    # git clone git@github.com:nixz/VueNix.pv.git
 
 Make a build directory
 
