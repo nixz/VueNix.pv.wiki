@@ -7,3 +7,19 @@
 * [Qt 5.9](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
 * [Visual Studio 2015](https://my.visualstudio.com/Downloads?q=visual%20studio%202015&wt.mc_id=o~msft~vscom~older-downloads)
 * [Git](https://git-scm.com/download/win)
+* [OpenVR](https://github.com/ValveSoftware/openvr/archive/master.zip)
+
+## Compilation
+
+Clone VueNix.pv
+
+Make a build directory
+
+Run CMake-gui
+
+Set the source and build directories
+
+Configure and Make
+
+Load project in Visual Studio and compile
+
