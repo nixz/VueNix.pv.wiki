@@ -24,7 +24,7 @@ Make a build directory
 
     # mkdir build
 
-Run CMake-gui set the source and build directories to the corresponding source and build directory
+Run CMake-gui set the source and build directories to the corresponding source directory (/path/to/VueNix.pv/VueNix.pv) and build directory (/path/to/VueNix.pv/build)
 
 Add path to QT and OpenVR 
 
