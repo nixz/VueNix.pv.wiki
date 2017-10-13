@@ -19,7 +19,9 @@ Run CMake-gui
 
 Set the source and build directories
 
+Add path to QT and OpenVR
+
 Configure and Make
 
-Load project in Visual Studio and compile
+Load project in Visual Studio and build
 
