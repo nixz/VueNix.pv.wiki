@@ -1,0 +1,9 @@
+# Welcome to the VueNix.pv wiki!
+
+## Prerequisites : 
+
+* Windows Operating System (for now)
+* [CMake](https://cmake.org/files/v3.10/cmake-3.10.0-rc2-win32-x86.msi)
+* [Qt 5.9](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe)
+* [Visual Studio 2015](https://my.visualstudio.com/Downloads?q=visual%20studio%202015&wt.mc_id=o~msft~vscom~older-downloads)
+* [Git](https://git-scm.com/download/win)
