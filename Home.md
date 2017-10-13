@@ -11,7 +11,7 @@
 
 ## Compilation
 
-* Open Git-Bash application and create/change directory to the required folder
+Open Git-Bash application and create/change directory to the required folder
 
     # mkdir VueNix.pv
     # cd Vuenix.pv
