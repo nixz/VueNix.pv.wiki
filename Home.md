@@ -28,11 +28,9 @@ Run cmake-gui set the source and build directories to the corresponding source d
 
 [[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeConfig.PNG]]
 
-[[https://github.com/nixz/VueNix.pv.wiki.git/blob/master/images/CMakeConfig.PNG|alt=octocat]]
-
-![CMake Config](https://github.com/nixz/VueNix.pv.wiki.git/images/CMakeConfig.png)
-
 Add path to QT 
+
+[[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeQt5.PNG]]
 
 Add path to OpenVR 
 
