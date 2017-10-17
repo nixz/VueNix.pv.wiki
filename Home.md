@@ -34,6 +34,8 @@ Add path to QT
 
 Add path to OpenVR 
 
+[[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeOpenVR.PNG]]
+
 Configure and Generate 
 
 Load project in Visual Studio and build
