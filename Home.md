@@ -26,6 +26,8 @@ Make a build directory
 
 Run cmake-gui set the source and build directories to the corresponding source directory (/path/to/VueNix.pv/VueNix.pv) and build directory (/path/to/VueNix.pv/build)
 
+[[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeConfig.PNG]]
+
 [[https://github.com/nixz/VueNix.pv.wiki.git/blob/master/images/CMakeConfig.png|alt=octocat]]
 
 ![CMake Config](https://github.com/nixz/VueNix.pv.wiki.git/images/CMakeConfig.png)
