@@ -38,5 +38,7 @@ Add path to OpenVR
 
 Configure and Generate 
 
+[[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeConfigGenerate.PNG]]
+
 Load project in Visual Studio and build
 
