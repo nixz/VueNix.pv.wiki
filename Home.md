@@ -26,9 +26,11 @@ Make a build directory
 
 Run cmake-gui set the source and build directories to the corresponding source directory (/path/to/VueNix.pv/VueNix.pv) and build directory (/path/to/VueNix.pv/build)
 
-Add path to QT and OpenVR 
+Add path to QT 
 
-Configure and Make
+Add path to OpenVR 
+
+Configure and Generate 
 
 Load project in Visual Studio and build
 
