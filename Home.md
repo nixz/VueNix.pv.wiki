@@ -28,7 +28,7 @@ Run cmake-gui set the source and build directories to the corresponding source d
 
 [[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeConfig.PNG]]
 
-[[https://github.com/nixz/VueNix.pv.wiki.git/blob/master/images/CMakeConfig.png|alt=octocat]]
+[[https://github.com/nixz/VueNix.pv.wiki.git/blob/master/images/CMakeConfig.PNG|alt=octocat]]
 
 ![CMake Config](https://github.com/nixz/VueNix.pv.wiki.git/images/CMakeConfig.png)
 
