@@ -32,13 +32,13 @@ Add path to QT
 
 [[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeQt5.PNG]]
 
-Add path to OpenVR 
+Add path to OpenVR. Check and fill the following fields in CMake-gui
 
 [[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeOpenVR.PNG]]
 
-Configure and Generate 
+Configure and Generate by clicking the configure and generate button on the CMake-gui
 
 [[https://github.com/nixz/VueNix.pv/blob/master/images/CMakeConfigGenerate.PNG]]
 
-Load project in Visual Studio and build
+Load project in Visual Studio and build by clicking on Open Project button
 
